@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FYNDs</string>
+    
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="login_button">Log In</string>
+    <string name="signup_button">Sign Up</string>
+    
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="search_hint">Search products...</string>
+    <string name="categories">Categories</string>
+    <string name="products">Products</string>
+    <string name="sell_items">Sell Items</string>
+    
+    <!-- Product -->
+    <string name="product_title">Product Title</string>
+    <string name="price">Price</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="product_details">Product Details</string>
+    
+    <!-- Seller -->
+    <string name="seller_panel">Seller Panel</string>
+    <string name="publish_item">Publish Item</string>
+    <string name="item_name">Item Name</string>
+    <string name="item_price">Item Price</string>
+    <string name="item_description">Item Description</string>
+    <string name="item_category">Item Category</string>
+    <string name="select_image">Select Image</string>
+    <string name="publish">Publish</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Categories -->
+    <string name="category_clothing">Clothing</string>
+    <string name="category_bags">Bags</string>
+    <string name="category_toys">Toys</string>
+    <string name="category_shoes">Shoes</string>
+    
+    <!-- Cart -->
+    <string name="cart">Cart</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="total">Total</string>
+    <string name="checkout">Checkout</string>
+    <string name="checkout_message">Message to Seller</string>
+    <string name="checkout_message_hint">Add a message for the seller (optional)</string>
+    <string name="buyer_message">Message for Buyer</string>
+    <string name="seller_message">Message for Seller</string>
+    <string name="seller_address">Seller Address</string>
+    
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="my_orders">My Orders</string>
+    <string name="my_products">My Products</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="signup_successful">Sign up successful!</string>
+</resources>
